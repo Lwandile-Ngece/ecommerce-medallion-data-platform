@@ -1,0 +1,22 @@
+# --- Python ---
+venv/
+__pycache__/
+*.pyc
+.pytest_cache/
+
+# --- Environment / secrets ---
+.env
+
+# --- Generated/runtime data (keep folder structure, not contents) ---
+data/*
+!data/.gitkeep
+logs/*
+!logs/.gitkeep
+
+# --- Docker ---
+# (pgdata is a named volume, not a bind-mounted folder, so nothing to ignore there)
+
+# --- OS/editor cruft ---
+.DS_Store
+.vscode/
+*.swp
