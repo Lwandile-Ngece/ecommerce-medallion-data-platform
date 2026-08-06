@@ -81,3 +81,28 @@ limits (single node, ~15GB) you'll be using in the next phase.
 Export/extract these tables into Databricks Community Edition and build
 the bronze layer (raw landing) — see the follow-up conversation for that
 step.
+
+## New web application
+
+A Spring Boot backend and Angular frontend are now available under the
+[Application/backend](Application/backend) and [Application/frontend](Application/frontend) folders.
+
+### Backend
+
+```bash
+cd Application/backend
+$env:JAVA_HOME='C:\Program Files\Java\jdk-21.0.12'
+$env:PATH="$env:JAVA_HOME\bin;$env:PATH"
+.\maven\apache-maven-3.9.9\bin\mvn.cmd spring-boot:run
+```
+
+### Frontend
+
+```bash
+cd Application/frontend
+npm install
+npm start
+```
+
+The backend is configured to connect to PostgreSQL on port 5433 using the
+same credentials as the compose-based database in this repository.

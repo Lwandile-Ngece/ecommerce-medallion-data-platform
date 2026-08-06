@@ -16,6 +16,22 @@ logs/*
 # --- Docker ---
 # (pgdata is a named volume, not a bind-mounted folder, so nothing to ignore there)
 
+# --- Java / Spring Boot ---
+Application/backend/target/
+Application/backend/.mvn/wrapper/maven-wrapper.jar
+Application/backend/.mvn/wrapper/maven-wrapper.properties
+Application/backend/.idea/
+Application/backend/.classpath
+Application/backend/.project
+Application/backend/.settings/
+
+# --- Angular / Node ---
+Application/frontend/node_modules/
+Application/frontend/dist/
+Application/frontend/.angular/
+Application/frontend/.idea/
+Application/frontend/.vscode/
+
 # --- OS/editor cruft ---
 .DS_Store
 .vscode/
