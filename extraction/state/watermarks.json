@@ -1,1 +1,22 @@
-{}
+{
+  "products": {
+    "last_watermark": "2026-07-21 19:44:30.722464",
+    "last_extracted_at": "2026-07-23T16:12:02.315038"
+  },
+  "customers": {
+    "last_watermark": "2026-07-21 19:44:39.024585",
+    "last_extracted_at": "2026-07-23T16:12:06.106632"
+  },
+  "inventory": {
+    "last_watermark": "2026-07-21 19:44:30.758060",
+    "last_extracted_at": "2026-07-23T16:12:11.990232"
+  },
+  "orders": {
+    "last_watermark": "2026-07-21 19:44:49.271200",
+    "last_extracted_at": "2026-07-23T16:12:15.855238"
+  },
+  "order_items": {
+    "last_watermark": "449557",
+    "last_extracted_at": "2026-07-23T16:12:23.154292"
+  }
+}
